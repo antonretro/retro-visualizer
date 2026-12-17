@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Harbour Lights",
+    "bg": 2101767,
+    "c1": 15447587,
+    "c2": 7206399,
+    "set": {
+      "mode": 1,
+      "trail": 2,
+      "barWidth": 0,
+      "gap": 3,
+      "barSpeed": 4,
+      "peakHold": 12,
+      "showPeaks": true,
+      "fade": 12
+    }
+  }
+]

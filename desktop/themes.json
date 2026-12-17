@@ -1,0 +1,13 @@
+{
+  "barswaves": [
+    {
+      "title": "Neon Tide",
+      "bg": 1574666,
+      "c1": 16764992,
+      "c2": 11823615,
+      "set": {
+        "mode": 3, "trail": 1, "fade": 18, "gap": 3, "showPeaks": true
+      }
+    }
+  ]
+}
